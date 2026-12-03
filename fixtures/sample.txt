@@ -1,0 +1,3 @@
+A local queue delivers a fixed job.
+The worker counts lines in this fixture.
+The server accepts the result once.
